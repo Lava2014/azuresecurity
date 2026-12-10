@@ -10,8 +10,6 @@ tags: [Azure, Azure WAF, Cloud Security, Cyber Security, API Security, Applicati
 
 With automated and AI-assisted cyberattacks becoming increasingly sophisticated, organisations are investing heavily in application security.
 
-But are we always configuring our existing security controls correctly?
-
 Here's an important Azure Application Gateway Web Application Firewall (WAF) behaviour worth understanding.
 
 ## An Allow rule is NOT an exclusive allowlist.
