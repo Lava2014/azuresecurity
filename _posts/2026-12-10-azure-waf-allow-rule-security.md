@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "A Small Azure WAF Configuration Detail That Could Leave Your APIs Exposed"
+title: "Understanding Azure WAF Custom Rules: Allow vs Block"
 date: 2026-12-10
 categories: [Azure Security]
 tags: [Azure, Azure WAF, Cloud Security, Cyber Security, API Security, Application Gateway, DevSecOps]
