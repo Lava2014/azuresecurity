@@ -6,7 +6,7 @@ categories: [Azure Security]
 tags: [Azure, Azure WAF, Cloud Security, Cyber Security, API Security, Application Gateway, DevSecOps]
 ---
 
-# 🔐 A Small Azure WAF Configuration Detail That Could Leave Your APIs Exposed
+# 🔐 Understanding Azure WAF Custom Rules: Allow vs Block
 
 With automated and AI-assisted cyberattacks becoming increasingly sophisticated, organisations are investing heavily in application security.
 
